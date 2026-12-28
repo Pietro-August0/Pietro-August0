@@ -45,8 +45,7 @@
   ],
 
   "currentlyBuilding": [
-    "VAGGU"
-    "Projeto-SESI-FLL-2026(ybyrá)"
+    "Feras do Vôlei system"
   ],
 
   "currentlyLearning": [
